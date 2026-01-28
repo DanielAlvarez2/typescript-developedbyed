@@ -1,1 +1,1 @@
-[TypeScript - developedbyed 16m:58s](https://www.youtube.com/watch?v=kq6IhAZVNh8%t=0s)
+[TypeScript/React - developedbyed 16m:58s](https://www.youtube.com/watch?v=kq6IhAZVNh8%t=0s)
